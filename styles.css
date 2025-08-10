@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Oleo+Script+Swash+Caps&display=swap');
+
+/* Geef het article-element een display: inline-block; om te voorkomen dat dit element over de volledige breedte van de
+pagina strekt. */
+
+img {
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    border: 8px solid #A96D61;
+    margin-bottom: 10px;
+}
+
+
+/*Wijs de juiste kleuren toe aan de elementen. Er is gebruik gemaakt van de kleuren #A96D61 (tekst- en randkleur),
+#EAD8C7 (badge-kleur). */
+
+article {
+    border: 5px #A96D61;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #A96D61;
+    font-family: Oleo Script Swash Caps, cursive;
+    font-size: 60px;
+    margin: 0;
+    text-align: center;
+}
+
+article {
+    display: inline-block;
+    padding: 32px;
+    border-radius: 8px;
+    background-color: #EAD8C7;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.10);
+}
+
